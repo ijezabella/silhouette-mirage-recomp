@@ -1,0 +1,56 @@
+# psxrecomp user settings - written by the launcher. Safe to hand-edit.
+# Overrides the bundled game.toml; the command line overrides this file.
+settings_format = 2
+
+[video]
+renderer          = "opengl"
+window_width      = 960
+fullscreen        = 2
+render_thread = false
+present_thread = false
+frame_generation = false
+vsync             = "on"
+frame_interpolation = false
+frame_interpolation_fps = 0
+aspect_ratio      = "4:3"
+pgxp_preserve_projection = true
+pgxp_depth_buffer = true
+pgxp_color_correction = true
+pgxp_seam = "fine"
+geometry_correction = true
+perspective_texturing = true
+
+[audio]
+volume = 100
+
+[hotkeys]
+rewind_pad = 1272
+save_state_menu_pad = 2040
+fast_forward_speed = 4
+fast_forward_mode = "hold"
+fast_forward_pad = 1528
+fast_forward_toggle_pad = 0
+
+[launcher]
+skip_launcher = false
+
+[disc]
+path = "disc/Silhouette Mirage (USA).cue"
+
+[memcard]
+dir     = "saves"
+card1   = "saves/card1.mcd"
+card2   = "saves/card2.mcd"
+enable1 = true
+enable2 = true
+
+[controller]
+p1_device = "0300fa67373500004010000000017801"
+p1_mode   = "analog"
+p1_deadzone = 3276
+multitap  = true
+multitap_analog = true
+deadzone  = 3276
+
+[localization]
+language = "en"
