@@ -49,7 +49,7 @@ Would like it if anyone with Linux or MacOS can confirm if the recomp works, fee
 </p>
 <!-- /retcomm-launcher -->
 
-- The Launcher is now available in releases, Windows works, instructions are on the releases page
+- The Launcher is now available in releases, Windows tested and working, instructions are on the releases page
 - Linux and MacOS are unverified if they are working.
 - 16:9 support does not function and I couldn't fix it no matter how hard I tried for some reason so it's not going to be fixed
 - Ability to use your own background and logos, ability to play music which stops upon playing the game, all important settings are working
