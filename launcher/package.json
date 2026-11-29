@@ -1,6 +1,7 @@
 {
   "name": "silhouette-mirage-launcher",
   "version": "2.0.0",
+  "homepage": "https://github.com/ijezabella/silhouette-mirage-recomp",
   "description": "Cross-platform launcher for the Silhouette Mirage PSXRecomp project",
   "main": "main.js",
   "private": true,
