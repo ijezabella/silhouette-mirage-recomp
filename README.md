@@ -41,6 +41,19 @@ Silhouette Mirage is a 2D action platformer starring Shyna, set in a world divid
 
 Would like it if anyone with Linux or MacOS can confirm if the recomp works, feel free to drop me a message or if there are issues post there.
 
+## Optional Launcher
+
+<!-- retcomm-launcher -->
+<p align="center">
+  <img src="launcher.png" alt="Silhouette Mirage Launcher" width="600">
+</p>
+<!-- /retcomm-launcher -->
+
+- The Launcher is now available in releases, Windows works, instructions are on the releases page
+- Linux and MacOS are unverified if they are working.
+- 16:9 support does not function and I couldn't fix it no matter how hard I tried for some reason so it's not going to be fixed
+- Ability to use your own background and logos, ability to play music which stops upon playing the game, all important settings are working
+
 ## Cheat Support
 
 Includes an optional built-in cheat package with toggles available in the mod menu.
