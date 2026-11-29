@@ -1,0 +1,4 @@
+OPTIONAL EXE / APP ICON
+=======================
+Put your own icon here as   build/icon.png   (square PNG, 1024 x 1024 recommended).
+electron-builder converts it to .ico / .icns automatically. Without it, the default icon is used.
